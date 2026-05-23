@@ -1,0 +1,9 @@
+Flask
+Flask-MySQLdb
+transformers
+torch
+pillow
+opencv-python
+python-dotenv
+streamlit
+matplotlib
